@@ -1,0 +1,277 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>T3 - Comunicación Psicosocial</title>
+<style>
+*{box-sizing:border-box;margin:0;padding:0;}
+body{font-family:'Segoe UI',system-ui,sans-serif;background:#0f1117;color:#e8e8e8;line-height:1.6;}
+.hero{background:linear-gradient(135deg,#0a1a35 0%,#0d1525 100%);padding:2.5rem 2rem 1.5rem;text-align:center;border-bottom:1px solid #2a2f4a;}
+.hero h1{font-size:2rem;font-weight:800;background:linear-gradient(90deg,#6fb3f7,#5eead4,#86efac);-webkit-background-clip:text;-webkit-text-fill-color:transparent;margin-bottom:.4rem;}
+.hero p{color:#94a3b8;font-size:.95rem;}
+.nav{display:flex;flex-wrap:wrap;gap:.4rem;padding:.8rem 1.5rem;background:#161b2e;border-bottom:1px solid #2a2f4a;position:sticky;top:0;z-index:100;}
+.nav a{font-size:.75rem;padding:.25rem .7rem;border-radius:999px;background:#1e2440;color:#94a3b8;text-decoration:none;border:1px solid #2a3050;transition:all .2s;}
+.nav a:hover{background:#2a3260;color:#e2e8f0;}
+.container{max-width:960px;margin:0 auto;padding:1.5rem 1.2rem;}
+.section{background:#161b2e;border:1px solid #2a3050;border-radius:16px;margin-bottom:1.5rem;overflow:hidden;}
+.sh{padding:.85rem 1.25rem;display:flex;align-items:center;gap:.65rem;border-bottom:1px solid #2a3050;}
+.sn{width:30px;height:30px;border-radius:50%;display:flex;align-items:center;justify-content:center;font-weight:800;font-size:.8rem;flex-shrink:0;}
+.st{font-size:1.05rem;font-weight:700;}
+.sb{padding:1.25rem 1.5rem;}
+.s-az .sh{background:#0a1525;} .s-az .sn{background:#185FA5;color:#fff;} .s-az .st{color:#6fb3f7;}
+.s-tl .sh{background:#051510;} .s-tl .sn{background:#0F6E56;color:#fff;} .s-tl .st{color:#5eead4;}
+.s-ve .sh{background:#0a1505;} .s-ve .sn{background:#3B6D11;color:#fff;} .s-ve .st{color:#86efac;}
+.s-mo .sh{background:#120e20;} .s-mo .sn{background:#534AB7;color:#fff;} .s-mo .st{color:#c4b5fd;}
+.s-am .sh{background:#160e04;} .s-am .sn{background:#854F0B;color:#fff;} .s-am .st{color:#fbbf24;}
+.s-ro .sh{background:#1a0505;} .s-ro .sn{background:#A32D2D;color:#fff;} .s-ro .st{color:#f87171;}
+.s-pk .sh{background:#1a0520;} .s-pk .sn{background:#7C3AED;color:#fff;} .s-pk .st{color:#e879f9;}
+.mnemo{background:#1e2440;border:2px solid #3a4080;border-radius:12px;padding:.9rem 1.1rem;margin:1rem 0;text-align:center;}
+.mnemo-l{font-size:.68rem;color:#64748b;text-transform:uppercase;letter-spacing:2px;margin-bottom:.4rem;}
+.mnemo-w{font-size:1.5rem;font-weight:900;letter-spacing:3px;color:#a78bfa;}
+.mnemo-e{font-size:.82rem;color:#94a3b8;margin-top:.35rem;}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(185px,1fr));gap:.65rem;margin:.8rem 0;}
+.card{background:#1e2440;border:1px solid #2a3050;border-radius:10px;padding:.8rem .9rem;}
+.ct{font-weight:700;font-size:.86rem;margin-bottom:.25rem;}
+.cb{font-size:.8rem;color:#94a3b8;line-height:1.5;}
+.c-az .ct{color:#6fb3f7;} .c-tl .ct{color:#5eead4;} .c-ve .ct{color:#86efac;}
+.c-mo .ct{color:#c4b5fd;} .c-am .ct{color:#fbbf24;} .c-ro .ct{color:#f87171;} .c-pk .ct{color:#e879f9;}
+.alert{border-radius:8px;padding:.7rem .9rem;margin:.65rem 0;font-size:.83rem;border-left:3px solid;}
+.ai{background:#0d1f3a;border-color:#185FA5;color:#93c5fd;}
+.aw{background:#1a0e04;border-color:#d97706;color:#fcd34d;}
+.ao{background:#0a1405;border-color:#3B6D11;color:#86efac;}
+.ar{background:#1a0505;border-color:#A32D2D;color:#fca5a5;}
+table{width:100%;border-collapse:collapse;font-size:.84rem;margin:.8rem 0;}
+th{background:#1e2440;color:#94a3b8;padding:.5rem .8rem;text-align:left;font-size:.73rem;text-transform:uppercase;letter-spacing:1px;}
+td{padding:.5rem .8rem;border-top:1px solid #2a3050;vertical-align:top;}
+tr:hover td{background:#1a1f35;}
+h3{color:#e2e8f0;font-size:.9rem;margin:1rem 0 .5rem;font-weight:700;}
+p{margin-bottom:.55rem;font-size:.88rem;color:#cbd5e1;}
+ul{padding-left:1.1rem;margin-bottom:.55rem;}
+li{font-size:.84rem;color:#94a3b8;margin-bottom:.18rem;}
+strong{color:#e2e8f0;font-weight:700;}
+em{color:#a78bfa;font-style:italic;}
+.tag{display:inline-block;padding:.15rem .5rem;border-radius:999px;font-size:.72rem;font-weight:600;margin:.12rem;}
+.t-az{background:#1e3a8a;color:#bfdbfe;} .t-tl{background:#064e3b;color:#99f6e4;}
+.t-ve{background:#14532d;color:#bbf7d0;} .t-am{background:#78350f;color:#fde68a;}
+.t-mo{background:#4c1d95;color:#ddd6fe;} .t-ro{background:#7f1d1d;color:#fecaca;}
+.t-pk{background:#701a75;color:#f5d0fe;}
+.pct-bar{display:flex;align-items:center;gap:.75rem;margin:.6rem 0;}
+.pct-label{font-size:.82rem;color:#94a3b8;min-width:80px;}
+.pct-fill{height:12px;border-radius:6px;position:relative;}
+.pct-num{font-size:.8rem;font-weight:700;min-width:35px;}
+.kinesia-table{font-size:.8rem;}
+.kinesia-table td{padding:.45rem .7rem;font-size:.78rem;}
+.kinesia-table .gesto{color:#6fb3f7;font-weight:700;}
+.kinesia-table .sig{color:#94a3b8;}
+</style>
+</head>
+<body>
+<div class="hero">
+  <h1>💬 T3 · Comunicación Psicosocial</h1>
+  <p>Resumen nemotécnico completo · APSE03 · 62 páginas condensadas</p>
+</div>
+<nav class="nav">
+  <a href="#s1">Elementos</a>
+  <a href="#s2">Tipos comunicación</a>
+  <a href="#s3">CNV</a>
+  <a href="#s4">Obstáculos</a>
+  <a href="#s5">Empatía/Asertividad</a>
+  <a href="#s6">Técnicas grupales</a>
+  <a href="#s7">Sanitario-Paciente</a>
+  <a href="#s8">Malos tratos</a>
+</nav>
+<div class="container">
+
+<!-- S1 ELEMENTOS -->
+<div class="section s-az" id="s1">
+  <div class="sh"><div class="sn">1</div><div class="st">Elementos de la Comunicación</div></div>
+  <div class="sb">
+    <p>Comunicación = proceso <strong>bidireccional</strong> donde el emisor envía un mensaje al receptor que responde mediante <strong>retroalimentación (feedback)</strong>.</p>
+    <div class="mnemo">
+      <div class="mnemo-l">Elementos personales + materiales</div>
+      <div class="mnemo-w">E · R · M · CAN · CÓD · CON</div>
+      <div class="mnemo-e"><strong>E</strong>misor · <strong>R</strong>eceptor · <strong>M</strong>ensaje · <strong>Can</strong>al · <strong>Cód</strong>igo · <strong>Con</strong>texto</div>
+    </div>
+    <div class="grid">
+      <div class="card c-az"><div class="ct">Emisor</div><div class="cb">Toma la iniciativa. Codifica la idea. La etapa más importante: si no codifica bien, todo falla.</div></div>
+      <div class="card c-az"><div class="ct">Receptor</div><div class="cb">Decodifica el mensaje y da feedback. Debe evitar escucha selectiva.</div></div>
+      <div class="card c-az"><div class="ct">Mensaje</div><div class="cb">Objetivo de la comunicación. Debe ser claro, con frases cortas y motivador.</div></div>
+      <div class="card c-az"><div class="ct">Canal</div><div class="cb">Soporte del mensaje (aire, papel, pantalla). Los ruidos del canal son obstáculos físicos.</div></div>
+      <div class="card c-az"><div class="ct">Código</div><div class="cb">Conjunto de signos/símbolos. Debe ser compartido por ambos. Si uno no lo conoce → barrera semántica.</div></div>
+      <div class="card c-az"><div class="ct">Contexto</div><div class="cb">Situación en que se produce el mensaje. Matiza y da significado. <em>Ej: "caldo" en gasolinera vs restaurante.</em></div></div>
+    </div>
+    <div class="alert aw"><strong>Trampa:</strong> Alberto pide "caldo" en una gasolinera y le llenan el depósito → la distorsión fue el <strong>CONTEXTO</strong>.</div>
+  </div>
+</div>
+
+<!-- S2 TIPOS COMUNICACIÓN -->
+<div class="section s-tl" id="s2">
+  <div class="sh"><div class="sn">2</div><div class="st">Tipos de Comunicación</div></div>
+  <div class="sb">
+    <div class="grid">
+      <div class="card c-tl"><div class="ct">📝 Comunicación Escrita</div><div class="cb"><strong>Ventajas:</strong> permanencia, no distorsión (sólo una interpretación).<br><strong>Inconvenientes:</strong> no hay feedback inmediato, no se puede usar lenguaje no verbal.<br><strong>Pasos:</strong> 1. Preparación 2. Mensaje 3. Redacción.</div></div>
+      <div class="card c-tl"><div class="ct">🗣️ Comunicación Oral</div><div class="cb"><strong>La más utilizada</strong> por su inmediatez. Soporte: el aire.<br><strong>Inconvenientes:</strong> fácil distorsión, escaso nivel de recuerdo.<br>Lo ideal: combinar oral + escrita.</div></div>
+      <div class="card c-tl"><div class="ct">👁️ Comunicación No Verbal (CNV)</div><div class="cb">Signos no lingüísticos: gestos, miradas, posturas, sonrisa, voz. <strong>El más sincero</strong> (inconsciente). El más universal.</div></div>
+    </div>
+    <div class="mnemo">
+      <div class="mnemo-l">Regla del 7-38-55 (Mehrabian)</div>
+      <div class="mnemo-w">7% · 38% · 55%</div>
+      <div class="mnemo-e">Palabras · Vocal/tono · Señales y gestos (CNV)</div>
+    </div>
+    <div class="pct-bar"><div class="pct-label">Palabras</div><div class="pct-fill" style="width:7%;background:#185FA5;min-width:8px"></div><div class="pct-num" style="color:#6fb3f7">7%</div></div>
+    <div class="pct-bar"><div class="pct-label">Vocal/Tono</div><div class="pct-fill" style="width:38%;background:#0F6E56"></div><div class="pct-num" style="color:#5eead4">38%</div></div>
+    <div class="pct-bar"><div class="pct-label">CNV / Gestos</div><div class="pct-fill" style="width:55%;background:#534AB7"></div><div class="pct-num" style="color:#c4b5fd">55%</div></div>
+  </div>
+</div>
+
+<!-- S3 CNV -->
+<div class="section s-ve" id="s3">
+  <div class="sh"><div class="sn">3</div><div class="st">Comunicación No Verbal — Kinesia, Proxemia, Paralingüística</div></div>
+  <div class="sb">
+    <div class="mnemo">
+      <div class="mnemo-l">Los 3 sistemas de CNV</div>
+      <div class="mnemo-w">K · P · PA</div>
+      <div class="mnemo-e"><strong>K</strong>inesia (gestos/posturas) · <strong>P</strong>roxemia (espacio) · <strong>Pa</strong>ralingüística (voz)</div>
+    </div>
+    <h3>Kinesia — Tabla Gesto/Significado</h3>
+    <table class="kinesia-table">
+      <tr><th>Gesto</th><th>Significado</th></tr>
+      <tr><td class="gesto">Mirada directa al hablar</td><td class="sig">Confianza y afectividad</td></tr>
+      <tr><td class="gesto">Si al hablar NO miras</td><td class="sig">Inseguridad</td></tr>
+      <tr><td class="gesto">Mirada hacia arriba al hablar</td><td class="sig">Estás mintiendo</td></tr>
+      <tr><td class="gesto">Oyente que no te mira</td><td class="sig">Desacuerdo con lo dicho</td></tr>
+      <tr><td class="gesto">Imitar postura del otro</td><td class="sig">Acuerdo con él</td></tr>
+      <tr><td class="gesto">Cambio frecuente de postura</td><td class="sig"><strong>Tensión o nerviosismo</strong></td></tr>
+      <tr><td class="gesto">Brazos/piernas cruzados</td><td class="sig">Protección</td></tr>
+      <tr><td class="gesto">Inclinarse hacia delante al hablar</td><td class="sig">Actitud positiva</td></tr>
+      <tr><td class="gesto">Morderse las uñas</td><td class="sig">Nerviosismo</td></tr>
+      <tr><td class="gesto">Abrir manos al hablar</td><td class="sig">Sinceridad</td></tr>
+      <tr><td class="gesto">Cerrar puños</td><td class="sig">Tensión</td></tr>
+      <tr><td class="gesto">Acariciar barbilla al escuchar</td><td class="sig">Interés</td></tr>
+      <tr><td class="gesto">Sonrisa sincera</td><td class="sig">↑ Confianza en el otro</td></tr>
+      <tr><td class="gesto">Sonrisa forzada</td><td class="sig">Desconfianza</td></tr>
+      <tr><td class="gesto">Mirar el reloj frecuentemente</td><td class="sig">Impaciencia</td></tr>
+    </table>
+    <div class="alert aw"><strong>Trampa:</strong> Cambio frecuente de postura → <strong>TENSIÓN</strong> (no acuerdo, no interés, no mentira).</div>
+    <h3>Proxemia</h3>
+    <p>Estudia el uso del espacio en relación al grado de cercanía. <strong>A menor distancia → mayor confianza.</strong> Si invades el espacio vital del otro, se cerrará a la comunicación.</p>
+    <h3>Paralingüística</h3>
+    <p>Dominio de la voz: <strong>Tono</strong> (estados emocionales: tristeza, alegría, rabia) · <strong>Volumen</strong> (igual) · <strong>Velocidad</strong> (rápida = nerviosismo; lenta = cansancio/tristeza) · <strong>Silencios</strong> (comprensión, reserva, dolor, reflexión).</p>
+  </div>
+</div>
+
+<!-- S4 OBSTÁCULOS -->
+<div class="section s-mo" id="s4">
+  <div class="sh"><div class="sn">4</div><div class="st">Obstáculos / Barreras a la Comunicación</div></div>
+  <div class="sb">
+    <div class="mnemo">
+      <div class="mnemo-l">4 tipos de obstáculos</div>
+      <div class="mnemo-w">P · S · F · Pe</div>
+      <div class="mnemo-e"><strong>P</strong>ersonales · <strong>S</strong>emánticos · <strong>F</strong>ísicos · <strong>Pe</strong>rcepción</div>
+    </div>
+    <div class="grid">
+      <div class="card c-mo"><div class="ct">Obstáculos Personales</div><div class="cb">Emociones del emisor/receptor · Personalidad · Defensa psicológica (ya sé lo que quiero oír) · Experiencias pasadas.<br><em>Solución: escucha activa, empatía, asertividad.</em></div></div>
+      <div class="card c-mo"><div class="ct">Obstáculos Semánticos</div><div class="cb"><strong>Ambigüedad</strong> (doble sentido) · <strong>Tecnicismos</strong> (palabras desconocidas) · <strong>Redundancia</strong> (en exceso → rechazo) · <strong>Contradicciones</strong> (verbal vs no verbal).<br><em>Causa: desconocimiento del código.</em></div></div>
+      <div class="card c-mo"><div class="ct">Obstáculos Físicos</div><div class="cb">Ruidos, corte de línea, condiciones ambientales extremas, equipos técnicos defectuosos, <strong>espacio/distancia excesiva.</strong><br><em>Solución: eliminar la causa física.</em></div></div>
+      <div class="card c-mo"><div class="ct">Obstáculos por Percepción</div><div class="cb"><strong>Prejuicios</strong> (ideas falsas preconcebidas) · <strong>Expectativas</strong> (comportamiento esperado) · <strong>Orden de la información</strong> · <strong>Efecto Halo</strong> (idealización que sesga todo lo posterior).</div></div>
+    </div>
+    <div class="alert aw"><strong>Trampa:</strong> "Mujer tenías que ser" ante una conductora infractora = <strong>PREJUICIO</strong> (no efecto halo). Efecto halo sería si ya sabes que esa conductora es buena y no le das importancia al error.</div>
+    <div class="alert aw"><strong>Trampa:</strong> Alguien habla en otro idioma = obstáculo <strong>SEMÁNTICO</strong> (no personal, no físico).</div>
+  </div>
+</div>
+
+<!-- S5 EMPATÍA Y ASERTIVIDAD -->
+<div class="section s-am" id="s5">
+  <div class="sh"><div class="sn">5</div><div class="st">Empatía y Asertividad</div></div>
+  <div class="sb">
+    <div style="display:grid;grid-template-columns:1fr 1fr 1fr;gap:.65rem;margin:.8rem 0;">
+      <div class="card c-am"><div class="ct">😶 Conducta Pasiva</div><div class="cb">No hace nada por miedo/vergüenza. No expresa sentimientos. Indecisión, mirada huidiza, voz vacilante.</div></div>
+      <div class="card c-am"><div class="ct">😡 Conducta Agresiva</div><div class="cb">Dice lo que piensa sin respetar a los demás. Consigue lo que quiere a cualquier precio. Mirada fija, voz alta, gestos amenazantes.</div></div>
+      <div class="card c-am"><div class="ct">✅ Conducta Asertiva</div><div class="cb">Defiende su postura <strong>respetando</strong> los derechos de la otra persona. Busca equilibrio. La más recomendada.</div></div>
+    </div>
+    <div class="alert aw"><strong>Trampa:</strong> La asertividad es "hablar pero respetando al otro" → es un <strong>habilidad comunicativa</strong>, no un obstáculo semántico.</div>
+    <p><strong>Empatía</strong> = comprensión de la situación del interlocutor para entender su postura. <em>No</em> significa olvidar tus ideas ni estar totalmente de acuerdo. El lema: <em>"ponerse en sus zapatos"</em>. La empatía ≠ acuerdo total.</p>
+    <p><strong>Counseling</strong> = relación de ayuda/asesoramiento al paciente para que sea ÉL quien tome sus propias decisiones. Sugerir más que imponer. Negociar, no mandar.</p>
+  </div>
+</div>
+
+<!-- S6 TÉCNICAS GRUPALES -->
+<div class="section s-tl" id="s6">
+  <div class="sh"><div class="sn">6</div><div class="st">Técnicas de Dinámica Grupal</div></div>
+  <div class="sb">
+    <p>Estudiadas por <strong>Kurt Lewin</strong>. Mejoran la comunicación y previenen el burnout. Potencian la adaptación social, cooperación y actitud positiva.</p>
+    <div class="mnemo">
+      <div class="mnemo-l">4 Técnicas principales</div>
+      <div class="mnemo-w">Ph · R · B · O</div>
+      <div class="mnemo-e"><strong>Ph</strong>illips 66 · <strong>R</strong>ole-playing · <strong>B</strong>rainstorming · <strong>O</strong>utdoor training</div>
+    </div>
+    <div class="grid">
+      <div class="card c-tl"><div class="ct">Phillips 66</div><div class="cb">Divide el grupo en subgrupos de <strong>6 personas</strong> durante <strong>6 minutos</strong>. Cada subgrupo elige un portavoz. Objetivo: <strong>participación de todos</strong>, incluso los tímidos.<br><em>Uso: conocer ideas de todos los miembros.</em></div></div>
+      <div class="card c-tl"><div class="ct">Role-playing</div><div class="cb">Se reparten papeles entre miembros. Historia sin final definido. Objetivos: desarrollar empatía, conocer personalidades, mejorar relaciones, analizar resolución de problemas.</div></div>
+      <div class="card c-tl"><div class="ct">Brainstorming (Tormenta de ideas)</div><div class="cb">Mayor número de <strong>ideas originales</strong> en corto tiempo. Reglas: <strong>prohibido criticar</strong> ideas, cantidad importa más que calidad, se pueden reformular ideas ajenas. Modera: un moderador externo.</div></div>
+      <div class="card c-tl"><div class="ct">Outdoor Training</div><div class="cb">Actividades al aire libre para mejorar cohesión, afectividad y conocimiento entre miembros. Permite conocer a los más aislados.</div></div>
+    </div>
+    <div class="alert aw"><strong>Trampa:</strong> "Si queremos conocer las ideas de TODOS los miembros" → <strong>Phillips 66</strong> (no brainstorming, que es para creatividad individual).</div>
+  </div>
+</div>
+
+<!-- S7 COMUNICACIÓN SANITARIO-PACIENTE -->
+<div class="section s-ve" id="s7">
+  <div class="sh"><div class="sn">7</div><div class="st">Comunicación Sanitario–Paciente</div></div>
+  <div class="sb">
+    <p>El modelo paternalista (médico decide todo) ha evolucionado hacia un modelo donde <strong>las decisiones las toma el paciente y su familia</strong>. La medicina basada en la afectividad (Albert Novell) favorece el respeto y confianza mutua.</p>
+    <p>La <strong>información</strong> debe ser <strong>gradual y continuada</strong> a lo largo de todo el procedimiento asistencial. Primero verbal, acompañada de escrito comprensible. Incluirá: diagnóstico, pronóstico y alternativas de tratamiento.</p>
+    <div class="alert aw"><strong>Frases que DEBES EVITAR ante víctimas:</strong><br>
+    ❌ "Puedo imaginarme por lo que has pasado"<br>
+    ❌ "Hay que darse prisa" / "Tenemos que llegar lo antes posible al hospital"<br>
+    ✅ "Debe haber sido terrible" / "Debe ser muy duro para usted"<br>
+    ✅ "Estamos aquí para ayudarle" / "Está siendo atendido"</div>
+    <div class="alert ai"><strong>Resiliencia</strong> = capacidad de todas las personas para reparar sus heridas psicológicas. Tu labor es facilitar el contexto para que esa capacidad se active.</div>
+  </div>
+</div>
+
+<!-- S8 MALOS TRATOS -->
+<div class="section s-ro" id="s8">
+  <div class="sh"><div class="sn">8</div><div class="st">Indicativos de Malos Tratos</div></div>
+  <div class="sb">
+    <h3>Tipos de Violencia Doméstica</h3>
+    <div class="grid">
+      <div class="card c-ro"><div class="ct">Violencia de Género</div><div class="cb">Todo acto de violencia hacia la mujer. 1er factor de riesgo: ser mujer.</div></div>
+      <div class="card c-ro"><div class="ct">Violencia Hacia Mayores</div><div class="cb">Acto único o repetido que causa daño a persona de avanzada edad por familiar o de confianza.</div></div>
+      <div class="card c-ro"><div class="ct">Violencia Paterno-Filial</div><div class="cb">Abusos y desatención de padres hacia hijos menores de 18 años.</div></div>
+      <div class="card c-ro"><div class="ct">Violencia Filio-Parental</div><div class="cb">Conductas reiteradas de agresión física, verbal o no verbal de hijos hacia padres.</div></div>
+    </div>
+    <h3>Tipos de Malos Tratos</h3>
+    <p><span class="tag t-ro">Físicos</span> actos voluntarios que provocan daño físico · <span class="tag t-ro">Psíquicos</span> insultos, amenazas, aislamiento, control · <span class="tag t-ro">Sexuales</span> imposición no consentida</p>
+    <h3>Indicadores de Malos Tratos en la Víctima</h3>
+    <ul>
+      <li>Síntomas: temor, ansiedad, depresión, sentimiento de culpa, vergüenza, falta de concentración, <strong>mirada huidiza</strong>.</li>
+      <li>Comunicación verbal: poco comunicativa, explicaciones vagas, confusas y contradictorias. Muchas verbalizaciones negativas.</li>
+      <li>Muchas veces la víctima aparece acompañada del agresor que responde por ella. El agresor se muestra excesivamente preocupado, solícito, <strong>despectivo e irónico</strong>.</li>
+    </ul>
+    <h3>Mitos sobre la Violencia de Género a Desmentir</h3>
+    <ul>
+      <li>"Hay un prototipo de mujer maltratada" → <strong>FALSO.</strong> Puede ocurrirle a cualquier mujer independientemente de clase social, religión o nivel educativo.</li>
+      <li>"Se produce solo en familias con pocos recursos" → <strong>FALSO.</strong> Es independiente del nivel económico.</li>
+      <li>"Cuando hay violencia es porque la víctima lo provocó" → <strong>FALSO.</strong> El maltratador no necesita estímulos para actuar.</li>
+      <li>"Los que consumen alcohol son violentos" → <strong>FALSO.</strong> También lo son sin alcohol.</li>
+    </ul>
+    <h3>Actuación ante Sospecha de Violencia de Género (5 puntos)</h3>
+    <ul>
+      <li>Atender a la víctima <strong>sin la presencia</strong> del posible maltratador.</li>
+      <li>Facilitar la expresión de sentimientos con escucha activa y empatía.</li>
+      <li>Empezar con preguntas generales e indirectas, poco a poco concretar.</li>
+      <li>Expresar claramente que la violencia <strong>nunca está justificada.</strong></li>
+      <li>Abordar directamente el tema de la violencia.</li>
+    </ul>
+    <div class="alert ai">OMS: "No tenga miedo de preguntar. La mayoría de las mujeres están dispuestas a revelar el maltrato cuando se les pregunta de forma directa y no valorativa."</div>
+  </div>
+</div>
+
+<div style="text-align:center;padding:1.5rem 0 .5rem;color:#4a5568;font-size:.75rem;">
+  Resumen basado íntegramente en APSE03 · APOYO PSICOLÓGICO EN SITUACIONES DE EMERGENCIA
+</div>
+</div>
+</body>
+</html>
